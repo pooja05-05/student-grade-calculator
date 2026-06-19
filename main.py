@@ -29,6 +29,7 @@ def main():
             print("Please enter a valid number.")
 
     marks = []
+    subject_names = []
     max_marks = 100
 
     for i in range(num_subjects):
@@ -76,6 +77,6 @@ def main():
     print("Status:", status)
     print("Category:", distinction)
 
-
+generate_report(name, marks)
 if __name__ == "__main__":
     main()
